@@ -311,7 +311,8 @@ class OnekoController: NSObject, NSApplicationDelegate {
         window.backgroundColor = .clear
         window.isOpaque = false
         window.hasShadow = false
-        window.level = .floating
+        window.level = .screenSaver
+        window.collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .stationary]
         window.ignoresMouseEvents = true // click-through
         
         imageView = NSImageView(frame: NSRect(x: 0, y: 0, width: size, height: size))
